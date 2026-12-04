@@ -42,8 +42,9 @@
                             if (node.Name == "title") title = node.InnerText.Trim();
                             if (node.Name == "content") content = node.InnerText.Trim();
                         }
-                        var config = new ReverseMarkdown.Config {
-                        	UnknownTags = ReverseMarkdown.Config.UnknownTagsOption.Bypass
+                        var config = new ReverseMarkdown.Config
+                        {
+                            Tags = { Unknown = ReverseMarkdown.Config.UnknownTagsOption.Bypass }
                         };
                         var converter = new ReverseMarkdown.Converter(config);
                         content = converter.Convert(content);
