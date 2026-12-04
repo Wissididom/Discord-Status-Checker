@@ -47,7 +47,7 @@ jobs:
           zip -rj release-artifacts/Discord-Status-Checker-macos-x64.zip bin/Release/net10.0/osx-x64/publish/*
           zip -rj release-artifacts/Discord-Status-Checker-macos-arm64.zip bin/Release/net10.0/osx-arm64/publish/*
       - name: Upload artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
           name: Discord-Status-Checker
           path: release-artifacts
